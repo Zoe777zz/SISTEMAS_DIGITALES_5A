@@ -1,6 +1,6 @@
 # Sistemas Digitales
 
-**Fecha:** pendiente de confirmar  
+**Fecha:** miercoles, 03 de diciembre de 2026  
 **Tema:** Arquitectura de UART, I2C y SPI en la ESP32, señales de control y modos SPI.
 
 ---
@@ -270,9 +270,3 @@ No existe un protocolo mejor para todos los casos. La elección depende del núm
 ## 9. Resumen general
 
 La ESP32 integra periféricos UART, I2C y SPI con diferentes mecanismos de comunicación. UART usa una conexión cruzada y sincronización sin reloj compartido; I2C emplea direcciones, ACK y líneas de drenaje abierto; SPI utiliza selección por hardware y modos de reloj configurables. Comprender estas diferencias permite realizar conexiones correctas y elegir la interfaz adecuada para cada proyecto.
-
----
-
-**Fuente:** fotografías de los apuntes y resumen teórico proporcionado para la clase 04.
-
-**Complementos y precisiones:** se corrigió la contradicción del material de referencia sobre el orden de bits (UART convencional: LSB primero; I2C: MSB primero), se aclaró que SPI sí utiliza CS, pero no direcciones de bus, se distinguieron los significados de ACK y NACK y se precisaron los flancos de captura de los cuatro modos. Se añadieron ejemplos de tiempos ideales y precauciones sobre las asignaciones de GPIO. Fecha pendiente de confirmar.

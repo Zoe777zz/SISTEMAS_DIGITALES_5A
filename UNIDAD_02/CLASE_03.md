@@ -1,8 +1,8 @@
 # Sistemas Digitales
 
 **Fecha:** martes, 02 de diciembre de 2026. 
-**Tema:** Fundamentos de comunicación serial: UART, I2C, SPI y concurrencia.
 
+**Tema:** Fundamentos de comunicación serial: UART, I2C, SPI y concurrencia.
 ---
 ## 1. Comunicación serial
 

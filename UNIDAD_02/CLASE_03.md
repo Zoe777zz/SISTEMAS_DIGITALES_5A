@@ -259,9 +259,3 @@ flowchart TD
 ## 9. Resumen general
 
 UART transmite sin reloj compartido; I2C y SPI utilizan reloj. I2C facilita conectar varios dispositivos con pocas líneas y SPI favorece transferencias rápidas. La selección depende de los requisitos del proyecto. Si varias tareas utilizan el mismo bus, la exclusión mutua ayuda a mantener las transacciones ordenadas.
-
----
-
-**Fuente:** fotografías de los apuntes y resumen teórico proporcionado para la clase 03.
-
-**Complementos y precisiones:** se añadieron ejemplos de orden de bits y duración de trama, se distinguieron baudios de bits por segundo, se aclararon las direcciones reservadas de I2C y la protección mediante mutex. La anotación aislada de IPv4 (192.168.3.232/24, red 192.168.3.0) no se desarrolla porque no pertenece al tema central. Fecha pendiente de confirmar. Se incorporó la fotografía adicional sobre interfaces de comunicación, protocolo, trama, buffer, topologías y cableado. La distinción entre líneas de señal y alimentación es una aclaración técnica complementaria.

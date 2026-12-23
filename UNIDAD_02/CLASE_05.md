@@ -191,8 +191,4 @@ Los tiempos son ejemplos de diseño, no mediciones. Deben ajustarse según los r
 
 Un RTOS permite dividir una aplicación embebida en tareas y administrar su ejecución de acuerdo con prioridades y requisitos temporales. Para evaluar el tiempo real se deben conocer los períodos, tiempos de ejecución y plazos, además de considerar interrupciones y recursos compartidos.
 
-## 10. Referencias de consulta
 
-- [Espressif — FreeRTOS Overview](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/freertos.html).
-- [FreeRTOS — Task priorities](https://ecos.freertos.org/Documentation/02-Kernel/02-Kernel-features/01-Tasks-and-co-routines/03-Task-priorities).
-- [Princeton University — CPU Scheduling](https://www.cs.princeton.edu/courses/archive/fall17/cos318/lectures/8.CPUScheduling.pdf).

@@ -1,7 +1,7 @@
 # Sistemas Digitales
 
-**Fecha:** Semana 9 (investigación autónoma; fecha exacta no indicada)  
-**Tema:** APE 9 — Procesos y threads en sistemas embebidos.
+**Fecha:** Semana 9 
+**Tema:** Procesos y threads en sistemas embebidos.
 
 ---
 
@@ -209,8 +209,3 @@ Antes de crear las tareas se debe inicializar la cola con xQueueCreate y comprob
 
 Los procesos e hilos permiten organizar el trabajo de un sistema. En FreeRTOS, las tareas funcionan como flujos de ejecución con contexto propio y memoria compartida. Las colas y mecanismos de sincronización facilitan la comunicación y previenen errores cuando se utilizan recursos comunes.
 
-## 10. Referencias de consulta
-
-- [Espressif — FreeRTOS (IDF), tareas y planificación](https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32/api-reference/system/freertos_idf.html).
-- [FreeRTOS — Reference Manual](https://en.freertos.org/media/2025/FreeRTOS_Reference_Manual_V8.2.1.pdf).
-- [Linux manual — pthreads, características de los hilos POSIX](https://man7.org/linux/man-pages/man7/pthreads.7.html).

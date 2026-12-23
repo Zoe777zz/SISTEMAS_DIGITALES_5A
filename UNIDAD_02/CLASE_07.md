@@ -241,9 +241,4 @@ Los mensajes y tiempos son ejemplos teóricos y el fragmento no fue ejecutado en
 
 FreeRTOS permite administrar tareas en microcontroladores mediante prioridades, estados de ejecución y temporización. La ESP32 puede aprovechar varios núcleos según su configuración, pero los recursos compartidos requieren coordinación. Una planificación correcta combina prioridades razonables, bloqueos, periodicidad, manejo breve de interrupciones y verificación experimental de los tiempos.
 
-## 12. Referencias de consulta
 
-- [Espressif — FreeRTOS (IDF), planificación SMP y API](https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32/api-reference/system/freertos_idf.html).
-- [Espressif — FreeRTOS Overview](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/freertos.html).
-- [FreeRTOS — Task priorities](https://ecos.freertos.org/Documentation/02-Kernel/02-Kernel-features/01-Tasks-and-co-routines/03-Task-priorities).
-- [FreeRTOS — Reference Manual](https://en.freertos.org/media/2025/FreeRTOS_Reference_Manual_V8.2.1.pdf).

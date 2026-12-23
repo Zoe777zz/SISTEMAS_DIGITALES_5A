@@ -1,7 +1,7 @@
 # Sistemas Digitales
 
 **Fecha:** No indicada (investigación autónoma)  
-**Tema:** APE 8 — Sistemas operativos de tiempo real (RTOS) y planificación de tareas.
+**Tema:** Sistemas operativos de tiempo real (RTOS) y planificación de tareas.
 
 ---
 

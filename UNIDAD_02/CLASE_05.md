@@ -1,6 +1,6 @@
 # Sistemas Digitales
 
-**Fecha:** No indicada (investigación autónoma)  
+**Fecha:** miercoles, 09 de diciembre de 2026
 **Tema:** Sistemas operativos de tiempo real (RTOS) y planificación de tareas.
 
 ---
